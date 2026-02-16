@@ -24,7 +24,13 @@ A lightweight, efficient Python agent that collects system CPU and RAM metrics a
    cd cpu_usage
    ```
 
-2. **Install dependencies:**
+2. **Start Local Kafka (Optional - requires Podman):**
+   ```bash
+   # Using Podman Compose
+   podman-compose up -d
+   ```
+
+3. **Install dependencies:**
    ```bash
    uv sync
    ```

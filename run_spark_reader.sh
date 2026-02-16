@@ -6,8 +6,10 @@ SPARK_KAFKA_PACKAGE="org.apache.spark:spark-sql-kafka-0-10_2.13:4.0.0-preview2" 
 
 echo "Starting Spark Metric Reader using uvx..."
 
+# Set PYTHONPATH to include the src directory so modules can be found
+export PYTHONPATH=$PYTHONPATH:$(pwd)/src
+
 # Run spark-submit with Kafka connector
-# We use uvx to run spark-submit from the pyspark package
 uvx --from pyspark spark-submit \
     --packages org.apache.spark:spark-sql-kafka-0-10_2.13:4.0.0-preview2 \
     src/spark_reader/main.py

@@ -1,12 +1,12 @@
 # Implementation Plan: Spark Metric Reader and Parquet Writer
 
 ## Phase 1: Environment and Core Logic
-- [ ] Task: Set up Spark dependencies and project structure
-    - [ ] Update `pyproject.toml` with `pyspark` and `pydantic`
-    - [ ] Create `src/spark_reader/` directory
-- [ ] Task: Implement Spark Schema and Data Model
-    - [ ] Write unit tests for the Spark schema mapping
-    - [ ] Define the Spark schema based on the `Metric` Pydantic model in `src/spark_reader/schema.py`
+- [x] Task: Set up Spark dependencies and project structure [2886ad6]
+    - [x] Update `pyproject.toml` with `pyspark` and `pydantic`
+    - [x] Create `src/spark_reader/` directory
+- [x] Task: Implement Spark Schema and Data Model [353badd]
+    - [x] Write unit tests for the Spark schema mapping
+    - [x] Define the Spark schema based on the `Metric` Pydantic model in `src/spark_reader/schema.py`
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Environment and Core Logic' (Protocol in workflow.md)
 
 ## Phase 2: Kafka Streaming Implementation

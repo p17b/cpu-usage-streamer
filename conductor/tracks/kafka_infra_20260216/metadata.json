@@ -1,0 +1,8 @@
+{
+  "track_id": "kafka_infra_20260216",
+  "type": "feature",
+  "status": "new",
+  "created_at": "2026-02-16T07:29:11Z",
+  "updated_at": "2026-02-16T07:29:11Z",
+  "description": "Setup local Kafka broker with KRaft using Podman."
+}

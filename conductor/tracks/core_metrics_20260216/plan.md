@@ -1,7 +1,7 @@
 # Implementation Plan: Core Resource Metric Collection and Kafka Streaming Agent
 
 ## Phase 1: Project Scaffolding
-- [ ] Task: Initialize project with `uv`
+- [~] Task: Initialize project with `uv`
     - [ ] Run `uv init`
     - [ ] Add dependencies: `psutil`, `confluent-kafka`, `pydantic`
     - [ ] Add dev dependencies: `pytest`, `pytest-cov`, `ruff`

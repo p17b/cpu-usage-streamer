@@ -20,5 +20,5 @@ def write_parquet_stream(df: DataFrame, output_path: str, checkpoint_path: str) 
             "path": output_path
         })
         .trigger(processingTime="60 seconds")
-        .start(output_path)
+        .start()
     )

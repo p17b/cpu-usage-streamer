@@ -6,9 +6,8 @@ SPARK_KAFKA_PACKAGE="org.apache.spark:spark-sql-kafka-0-10_2.13:4.0.0-preview2" 
 
 echo "Starting Spark Metric Reader using uvx..."
 
-# Run pyspark with Kafka connector
-# Note: uvx will handle the environment and download pyspark if needed
-# We pass the --packages to spark-submit via the command line arguments
-uvx --from pyspark pyspark \
+# Run spark-submit with Kafka connector
+# We use uvx to run spark-submit from the pyspark package
+uvx --from pyspark spark-submit \
     --packages org.apache.spark:spark-sql-kafka-0-10_2.13:4.0.0-preview2 \
     src/spark_reader/main.py

@@ -4,5 +4,3 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-- [x] **Track: Build core resource metric collection and Kafka streaming agent.**
-  *Link: [./tracks/core_metrics_20260216/](./tracks/core_metrics_20260216/)*

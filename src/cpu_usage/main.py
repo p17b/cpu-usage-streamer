@@ -3,6 +3,7 @@ import time
 import logging
 import signal
 import sys
+import socket
 from typing import Dict, Any
 from cpu_usage.collector import MetricCollector
 from cpu_usage.streamer import KafkaStreamer
@@ -51,12 +52,8 @@ def main():
     
     kafka_config = {
         'bootstrap.servers': bootstrap_servers,
-        'client.id': socket.gethostname() if 'socket' in sys.modules else 'cpu-usage-agent'
+        'client.id': socket.gethostname()
     }
-    
-    # Handle the fact that socket might not be imported yet if called directly
-    import socket
-    kafka_config['client.id'] = socket.gethostname()
 
     run_agent(kafka_config, topic, interval)
 

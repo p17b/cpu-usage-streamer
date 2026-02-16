@@ -1,0 +1,27 @@
+# Implementation Plan: Spark Metric Reader and Parquet Writer
+
+## Phase 1: Environment and Core Logic
+- [ ] Task: Set up Spark dependencies and project structure
+    - [ ] Update `pyproject.toml` with `pyspark` and `pydantic`
+    - [ ] Create `src/spark_reader/` directory
+- [ ] Task: Implement Spark Schema and Data Model
+    - [ ] Write unit tests for the Spark schema mapping
+    - [ ] Define the Spark schema based on the `Metric` Pydantic model in `src/spark_reader/schema.py`
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Environment and Core Logic' (Protocol in workflow.md)
+
+## Phase 2: Kafka Streaming Implementation
+- [ ] Task: Implement Spark Kafka Consumer
+    - [ ] Write unit tests for the Kafka stream configuration (mocking Spark session)
+    - [ ] Implement the Kafka read logic in `src/spark_reader/consumer.py`
+- [ ] Task: Implement Parquet Writer Logic
+    - [ ] Write unit tests for the Parquet write configuration
+    - [ ] Implement the Parquet write logic with checkpointing in `src/spark_reader/writer.py`
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: Kafka Streaming Implementation' (Protocol in workflow.md)
+
+## Phase 3: Integration and Execution
+- [ ] Task: Implement Main Entry Point
+    - [ ] Write integration tests for the full streaming pipeline (if feasible with local Spark)
+    - [ ] Create `src/spark_reader/main.py` to orchestrate the read and write process
+- [ ] Task: Create Execution Script
+    - [ ] Develop a shell script or `uv` command to run the application using `uvx pyspark` with the necessary Kafka connector packages
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: Integration and Execution' (Protocol in workflow.md)

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Spark / Hadoop
+spark-warehouse/
+data/
+*.log
+.ivy2/
+
+# Project Specific
+spark_reader.log
+nohup.out
+
+# Conductor Setup State (to avoid committing temporary setup progress)
+conductor/setup_state.json
+
+# Environment variables
+.env
